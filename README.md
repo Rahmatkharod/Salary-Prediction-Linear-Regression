@@ -90,12 +90,3 @@ Through this project, I learned:
 
 ---
 
-## 🚀 Future Improvements
-
-- Apply Multiple Linear Regression on datasets with multiple features.
-- Compare Linear Regression with other regression algorithms.
-- Deploy the trained model as a web application.
-
-
-
-If you found this project helpful, consider giving it a star!
